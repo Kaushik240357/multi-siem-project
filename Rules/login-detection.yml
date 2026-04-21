@@ -1,0 +1,12 @@
+</> YAML
+title: Login Failure Detection
+
+Logsource:
+  Product: windows 
+
+  Detection:
+    selection:
+      EventID: 4625
+    conduction: selection 
+
+    Level: medium 
